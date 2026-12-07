@@ -1,12 +1,7 @@
-# Ashira Fernando - portfolio website
+# Ashira Fernando — Portfolio
 
-This is a self-contained, responsive static website using the current portfolio design, typography, animated hero, scrolling tools ticker, and project imagery from the supplied portfolio ZIP. The existing project-specific layouts are retained, including readable Fragaligence pages, separate collection galleries, technical and commercial work groupings, and research categories.
+Public site: https://jdfd2262-tech.github.io/fashion_designer-/
 
-## Open the site
+This repository contains the complete static website. The source files are available at the repository root, and the full site archive, including all image and font assets, is stored in `website-package/` in numbered chunks. The Pages workflow joins and extracts those chunks, then deploys the site.
 
-Double-click `index.html`. Keep `assets`, `__l5e`, and the JavaScript and CSS files alongside it. The Google Fonts stylesheet needs an internet connection; local images and project files are included.
-
-The Graphic & Visual Communication home card uses the supplied Pure Xpressions "Always with you, honey" poster. Opening the project card still shows the complete project gallery. Images in project galleries open in the full-screen viewer and can be zoomed.
-
-Contact enquiries are prepared in the visitor's default email application. The Fragaligence interactive lookbook opens its external Heyzine link.
-
+Every push to `main` runs the GitHub Pages deployment workflow. Keep the root source files and the packaged archive in sync when making future changes.

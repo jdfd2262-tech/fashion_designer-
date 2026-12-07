@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171817">
+  <meta name="description" content="Ashira Fernando is a multidisciplinary designer working across fashion, apparel, textiles, graphics and digital visualisation.">
+  <meta property="og:title" content="Ashira Fernando — Designer">
+  <meta property="og:description" content="Fashion, apparel, textile and visual communication portfolio.">
+  <meta property="og:type" content="website">
+  <title>Ashira Fernando — Multidisciplinary Designer</title>
+  <link rel="icon" href="assets/ashira-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Oswald-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/MyriadPro-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" as="image" href="assets/images/geometry-home-card.jpg">
+  <link rel="preload" as="image" href="assets/images/neuromagination/01-concept-board.jpg">
+  <link rel="stylesheet" href="styles.css?v=responsive-loading-r1">
+  <script src="hero-motion.js?v=letter-reveal-r2" defer></script>
+  <script src="work-media.js?v=textile-aspect-r1" defer></script>
+  <script src="catalog.js?v=work-index-r1" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/framer-motion-dom.js" defer></script>
+  <script src="script.js?v=research-home-lookbook-r3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" data-view-target="home" aria-label="Ashira Fernando, home">
+      <span class="brand-name">ASHIRA FERNANDO</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#top" data-view-target="home">Home</a>
+      <a href="#work" data-view-target="academic">Academic work</a>
+      <a href="#practice" data-view-target="professional">Professional work</a>
+      <a href="#about" data-view-target="about">About</a>
+      <a class="nav-contact" href="#contact" data-view-target="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-view home-view" id="view-home" data-page-view="home">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-media" aria-hidden="true">
+        <picture class="hero-picture">
+          <source media="(max-width: 768px), (orientation: portrait) and (max-width: 1024px)" srcset="__l5e/assets-v1/071ba914-3db2-41e4-918a-483ad19f8a66/hero-portrait.jpg">
+          <img class="hero-photo" src="__l5e/assets-v1/d66d5deb-981c-46f0-8eaf-566f21886c85/hero-landscape.jpg" alt="" fetchpriority="high">
+        </picture>
+        <div class="hero-photo-shade"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="hero-specialty">Fashion Designer / Apparel CAD Artist / Graphic &amp; Textile Designer</p>
+        <h1 id="heroTitle" aria-label="Ashira Fernando"><span class="hero-name" aria-hidden="true"><span>A</span><span>S</span><span>H</span><span>I</span><span>R</span><span>A</span></span><span class="hero-surname" aria-hidden="true"><span>F</span><span>E</span><span>R</span><span>N</span><span>A</span><span>N</span><span>D</span><span>O</span></span></h1>
+        <div class="hero-intro">
+          <p class="hero-tagline">Designing Dreams,<br>Stitching Stories.</p>
+        </div>
+        <a class="hero-availability" href="#contact" data-view-target="contact"><span class="availability-dot" aria-hidden="true"></span><span class="availability-copy"><strong>Open to opportunities</strong><small>Remote · International · Relocation</small></span><span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="hero-scroll" href="#work" data-view-target="academic"><span class="hero-scroll-mouse" aria-hidden="true"><span></span></span><span>Explore my work</span></a>
+    </section>
+
+    <section class="quick-read" aria-label="Professional overview">
+      <div class="quick-fact"><span>NOW</span><strong>Apparel CAD Artist</strong><small>Private Icon Inc. · Remote</small></div>
+      <div class="quick-fact"><span>STUDY</span><strong>BA (Hons) Fashion Design</strong><small>Falmouth University via AMDT</small></div>
+      <div class="quick-fact"><span>BASED</span><strong>Sri Lanka</strong><small>Available internationally</small></div>
+    </section>
+
+    </div>
+
+    <div class="page-view" id="view-professional" data-page-view="professional" hidden>
+    <section class="section practice-section" id="practice" aria-labelledby="practiceTitle">
+      <div class="section-heading">
+        <div><span class="section-kicker">PROFESSIONAL / COMMERCIAL</span><h2 id="practiceTitle">Design in practice</h2></div>
+        <p>From garment concepts and production-ready artwork to textile surfaces and brand communication.</p>
+      </div>
+      <div class="work-index">
+      <nav class="work-filters" id="professionalFilters" aria-label="Professional work filters"></nav>
+      <div class="practice-grid" id="professionalProjects" aria-live="polite"></div>
+      </div>
+    </section>
+    </div>
+
+    <div class="page-view" id="view-academic" data-page-view="academic" hidden>
+    <section class="section work-section" id="work" aria-labelledby="workTitle">
+      <div class="section-heading">
+        <div><span class="section-kicker">ACADEMIC / CONCEPTUAL</span><h2 id="workTitle">Academic works</h2></div>
+        <p>Collections built through research, material experiments and image-making. Open a project to explore its pages and final looks.</p>
+      </div>
+      <div class="work-index">
+      <nav class="work-filters" id="academicFilters" aria-label="Academic work filters"></nav>
+      <div id="creativeProjects">
+        <h3 class="work-group-title">Creative and Design Projects</h3>
+        <div class="featured-grid" id="featuredProjects" aria-live="polite"></div>
+      </div>
+      <div id="academicResearchCategories" class="academic-research-categories">
+        <h3 class="work-group-title">Research and Academic Studies</h3>
+        <div id="researchCategoryCards"></div>
+      </div>
+      </div>
+      <a class="lookbook-glass research-entry" href="#research" data-view-target="research" aria-label="Explore the academic research archive">
+        <span class="lookbook-cover"><img src="assets/reports/covers/nodes-of-emotion.jpg" alt="Cover of The Nodes of Emotion and Fashion research" loading="lazy"><span class="lookbook-spine" aria-hidden="true"></span></span>
+        <span class="lookbook-copy"><span class="section-kicker">ACADEMIC / WRITTEN WORK</span><h3 class="letter-heading">Research, made visible</h3><span class="lookbook-description">Explore fashion psychology, textile practice, art history, brand identity and digital marketing research.</span><span class="lookbook-action">Explore the research archive <span aria-hidden="true">?</span></span></span>
+        <span class="research-entry-index" aria-hidden="true"><strong>06</strong><small>Studies</small></span>
+      </a>
+      <a class="lookbook-glass research-entry" data-reveal style="--reveal-index:6" href="https://heyzine.com/flip-book/e895ae4bf4.html" target="_blank" rel="noopener" aria-label="Open the Fragaligence interactive lookbook">
+        <span class="lookbook-cover"><img src="assets/images/fragaligence/looks/acceptance-02.jpg" alt="A final Fragaligence collection look" loading="lazy"><span class="lookbook-spine" aria-hidden="true"></span></span>
+        <span class="lookbook-copy"><span class="section-kicker">FRAGALIGENCE / A COLLECTION IN SIX CHAPTERS</span><h3 class="letter-heading">What if broken is beautiful?</h3><span class="lookbook-description">Explore the collection lookbook, from emotional research and concept through design development and final looks.</span><span class="lookbook-action">Open the Fragaligence lookbook <span aria-hidden="true">↗</span></span></span>
+        <span class="research-entry-index" aria-hidden="true"><strong>06</strong><small>Chapters</small></span>
+      </a>
+    </section>
+    </div>
+
+    <div class="page-view" id="view-research" data-page-view="research" hidden>
+    <section class="research-section" id="research" aria-label="Academic written work">
+      <div class="section research-inner">
+        <nav class="work-filters" id="researchFilters" aria-label="Research category filters"></nav>
+        <div class="research-layout">
+          <aside class="research-focus-panel">
+            <div class="research-current" aria-live="polite" aria-atomic="true">
+              <span class="research-current-category" id="researchCurrentCategory">Fashion &amp; design research</span>
+              <h3 id="researchCurrentTitle">Fashion and Textile Practices</h3>
+              <p id="researchCurrentSubtitle">Historical to contemporary contexts</p>
+            </div>
+            <span class="research-current-count"><span id="researchCurrentNumber">01</span><span aria-hidden="true"> / </span><span id="researchTotal">06</span></span>
+          </aside>
+          <div class="research-list" id="researchList"></div>
+        </div>
+      <a class="lookbook-glass research-entry" data-reveal style="--reveal-index:6" href="https://heyzine.com/flip-book/e895ae4bf4.html" target="_blank" rel="noopener" aria-label="Open the Fragaligence interactive lookbook">
+        <span class="lookbook-cover"><img src="assets/images/fragaligence/looks/acceptance-02.jpg" alt="A final Fragaligence collection look" loading="lazy"><span class="lookbook-spine" aria-hidden="true"></span></span>
+        <span class="lookbook-copy"><span class="section-kicker">FRAGALIGENCE / A COLLECTION IN SIX CHAPTERS</span><h3 class="letter-heading">What if broken is beautiful?</h3><span class="lookbook-description">Explore the collection lookbook, from emotional research and concept through design development and final looks.</span><span class="lookbook-action">Open the Fragaligence lookbook <span aria-hidden="true">↗</span></span></span>
+        <span class="research-entry-index" aria-hidden="true"><strong>06</strong><small>Chapters</small></span>
+      </a>
+      </div>
+    </section>
+    </div>
+
+    <div class="page-view" id="view-about" data-page-view="about" hidden>
+    <section class="section about-section about-cv" id="about" aria-labelledby="aboutTitle">
+      <div class="cv-intro">
+        <div class="about-copy">
+          <span class="section-kicker">Multidisciplinary designer</span>
+          <h2 id="aboutTitle">Ashira Omashee Fernando</h2>
+          <p class="about-lead">Fashion Designer / Apparel CAD Artist / Graphic &amp; Textile Designer</p>
+          <p>I develop concepts, garments, technical drawings and production-ready artwork for international clients. My practice spans fashion, textiles, graphic design and digital visual communication.</p>
+          <p>My research interests in fashion psychology, consumer behaviour and marketing inform how I approach design and the people it serves.</p>
+          <p class="cv-availability"><span class="availability-dot" aria-hidden="true"></span> Open to opportunities · Remote · International · Relocation</p>
+        </div>
+        <div class="cv-portrait" aria-hidden="true" data-reveal></div>
+      </div>
+      <section class="cv-section" aria-labelledby="experienceTitle">
+        <h3 id="experienceTitle" data-reveal>Professional experience</h3>
+        <div class="cv-entries">
+          <article data-reveal><p class="cv-date">August 2025 – Present · Remote</p><h4>Apparel CAD Artist</h4><p>Private Icon Inc. · California, United States</p><ul><li>Develop apparel concepts, garment artwork, colourways and embellishments.</li><li>Create technical drawings, tech packs and AI-assisted garment visualisations.</li><li>Coordinate vendor revisions and maintain production documentation.</li></ul></article>
+          <article data-reveal><p class="cv-date">October 2024 – Present · Freelance / Remote</p><h4>Freelance Fashion, Technical &amp; Graphic Designer</h4><p>PeoplePerHour</p><ul><li>Design collections, garment graphics and prints for emerging brands.</li><li>Produce apparel CADs and technical packs.</li><li>Use trend and consumer research to translate client briefs into design outcomes.</li></ul></article>
+        </div>
+      </section>
+      <section class="cv-section" aria-labelledby="educationTitle">
+        <h3 id="educationTitle" data-reveal>Education &amp; qualifications</h3>
+        <div class="cv-entries">
+          <article data-reveal><p class="cv-date">January 2023 – September 2025</p><h4>BA (Hons) Fashion Design</h4><p>Falmouth University via AMDT School of Creativity</p></article>
+          <article data-reveal><p class="cv-date">January 2021 – December 2023</p><h4>Advanced Diploma in Fashion Design (BTEC HND)</h4><p>AMDT School of Creativity · Pearson UK</p></article>
+          <article data-reveal><p class="cv-date">February – July 2025</p><h4>CIM Level 7 Postgraduate Diploma in Professional Marketing</h4><p>Sri Lanka Institute of Marketing</p></article>
+        </div>
+      </section>
+      <section class="cv-section" aria-labelledby="cvSkillsTitle">
+        <h3 id="cvSkillsTitle" data-reveal>What I do</h3>
+        <ul class="cv-skills" data-reveal><li>Fashion design &amp; collection development</li><li>Apparel CAD &amp; product development</li><li>Textile &amp; surface design</li><li>Graphic design &amp; visual communication</li><li>E-commerce &amp; digital content</li><li>AI-assisted creative development</li></ul>
+      </section>
+      <a class="cv-contact" href="#contact" data-view-target="contact" data-reveal>Get in touch <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="tools-section" id="tools" aria-label="Software and platforms">
+      <div class="section tools-inner">
+        <div class="tools-marquee" role="region" aria-label="Tools I use" data-reveal>
+          <div class="tools-marquee-track">
+            <div class="tools-marquee-row">
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/0be3bf15-0153-4e12-844e-87c91cc7f5ea/microsoftword.svg" alt="Microsoft Word logo"><span>Microsoft Word</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/a014962d-14b2-41b4-bfe9-908b6fedb301/microsoftexcel.svg" alt="Microsoft Excel logo"><span>Microsoft Excel</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/b75a3af3-bb4d-4806-a168-29695c3d9304/microsoftpowerpoint.svg" alt="Microsoft PowerPoint logo"><span>Microsoft PowerPoint</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/d1184b27-cdc3-4431-b967-904708dad265/adobeindesign.svg" alt="Adobe InDesign logo"><span>Adobe InDesign</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/f4c440ec-ac92-4661-8db0-88f4d8d8bcd5/adobephotoshop.svg" alt="Adobe Photoshop logo"><span>Adobe Photoshop</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/8708d881-ab92-484c-86b4-751638530322/adobeillustrator.svg" alt="Adobe Illustrator logo"><span>Adobe Illustrator</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/be1eb1df-4da8-46ca-91ee-8bede762ddf0/coreldraw.png" alt="CorelDRAW logo"><span>CorelDRAW</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/bf008097-8547-4697-a9cb-c96105dd3a6a/clo.png" alt="CLO3D logo"><span>CLO3D</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/fbc38b36-fdc9-4262-b347-3b5de60a08d2/canva.svg" alt="Canva logo"><span>Canva</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/b0e3190b-6b24-4590-a81d-8fe1528ef86f/openai.svg" alt="ChatGPT logo"><span>ChatGPT</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/354ca666-006c-4aa0-8d34-fe81394e0dec/googlegemini.svg" alt="Gemini logo"><span>Gemini</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/305046c1-f172-4340-a356-b9c98f3f3f9a/midjourney.svg" alt="Midjourney logo"><span>Midjourney</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/a754b1de-f77f-4cb1-bec4-c75e54283ff7/adobefirefly.png" alt="Adobe Firefly logo"><span>Adobe Firefly</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/964a5bf8-2c73-492b-a749-8cd70c38ad3f/leonardoai.png" alt="Leonardo.ai logo"><span>Leonardo.ai</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/3b6d5cdc-5e77-4c8d-b8cc-605bb3ebbd40/shopify.svg" alt="Shopify logo"><span>Shopify</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/53967644-e01b-470d-a7a9-52ef9b9a8219/amazon.svg" alt="Amazon logo"><span>Amazon</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/71895b64-6536-481e-95a4-e3e6bf438617/mirakl.png" alt="Mirakl logo"><span>Mirakl</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/79dfe19d-2a45-4f01-bf76-2ed03054f395/shipstation.png" alt="ShipStation logo"><span>ShipStation</span></div>
+            </div>
+            <div class="tools-marquee-row" aria-hidden="true">
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/0be3bf15-0153-4e12-844e-87c91cc7f5ea/microsoftword.svg" alt=""><span>Microsoft Word</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/a014962d-14b2-41b4-bfe9-908b6fedb301/microsoftexcel.svg" alt=""><span>Microsoft Excel</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/b75a3af3-bb4d-4806-a168-29695c3d9304/microsoftpowerpoint.svg" alt=""><span>Microsoft PowerPoint</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/d1184b27-cdc3-4431-b967-904708dad265/adobeindesign.svg" alt=""><span>Adobe InDesign</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/f4c440ec-ac92-4661-8db0-88f4d8d8bcd5/adobephotoshop.svg" alt=""><span>Adobe Photoshop</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/8708d881-ab92-484c-86b4-751638530322/adobeillustrator.svg" alt=""><span>Adobe Illustrator</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/be1eb1df-4da8-46ca-91ee-8bede762ddf0/coreldraw.png" alt=""><span>CorelDRAW</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/bf008097-8547-4697-a9cb-c96105dd3a6a/clo.png" alt=""><span>CLO3D</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/fbc38b36-fdc9-4262-b347-3b5de60a08d2/canva.svg" alt=""><span>Canva</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/b0e3190b-6b24-4590-a81d-8fe1528ef86f/openai.svg" alt=""><span>ChatGPT</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/354ca666-006c-4aa0-8d34-fe81394e0dec/googlegemini.svg" alt=""><span>Gemini</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/305046c1-f172-4340-a356-b9c98f3f3f9a/midjourney.svg" alt=""><span>Midjourney</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/a754b1de-f77f-4cb1-bec4-c75e54283ff7/adobefirefly.png" alt=""><span>Adobe Firefly</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/964a5bf8-2c73-492b-a749-8cd70c38ad3f/leonardoai.png" alt=""><span>Leonardo.ai</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/3b6d5cdc-5e77-4c8d-b8cc-605bb3ebbd40/shopify.svg" alt=""><span>Shopify</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/53967644-e01b-470d-a7a9-52ef9b9a8219/amazon.svg" alt=""><span>Amazon</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/71895b64-6536-481e-95a4-e3e6bf438617/mirakl.png" alt=""><span>Mirakl</span></div>
+              <div class="tool-card tool-pill"><img src="__l5e/assets-v1/79dfe19d-2a45-4f01-bf76-2ed03054f395/shipstation.png" alt=""><span>ShipStation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div class="page-view" id="view-contact" data-page-view="contact" hidden>
+    <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="section contact-inner">
+        <div class="contact-copy">
+          <span class="section-kicker">OPEN TO OPPORTUNITIES</span>
+          <h2 id="contactTitle">Let’s make something meaningful.</h2>
+          <p>For professional opportunities, creative collaborations, postgraduate applications and research-related enquiries.</p>
+          <div class="contact-details">
+            <a href="mailto:omashee68@gmail.com">omashee68@gmail.com</a>
+            <a href="https://www.linkedin.com/in/ashirafernando/" target="_blank" rel="noopener">LinkedIn profile</a>
+            <span>Sri Lanka / available internationally</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          <label>Organisation / University<input name="organisation" autocomplete="organization"></label>
+          <label>Enquiry type<select name="enquiry" required><option value="">Choose one</option><option>Employment opportunities</option><option>Freelance projects</option><option>Postgraduate admissions</option><option>Creative collaborations</option><option>Other enquiries</option></select></label>
+          <label>Message<textarea name="message" rows="3" required></textarea></label>
+          <button class="submit-button" type="submit">Prepare an email <span aria-hidden="true">↗</span></button>
+          <p class="form-note" id="formNote">This form opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top" data-view-target="home"><span class="brand-name">ASHIRA FERNANDO</span></a>
+    <nav class="footer-social" aria-label="Social profiles">
+      <a href="https://www.linkedin.com/in/ashirafernando/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><span class="social-monogram" aria-hidden="true">in</span><span>LinkedIn</span></a>
+      <span class="social-profile" aria-label="Behance profile to be linked"><span class="social-monogram social-behance" aria-hidden="true">Bē</span><span>Behance</span></span>
+      <span class="social-profile" aria-label="Instagram profile to be linked"><span class="social-monogram social-instagram" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.5" cy="6.8" r=".8"/></svg></span><span>Instagram</span></span>
+    </nav>
+    <a class="footer-contact" href="#contact" data-view-target="contact">Contact Ashira <span aria-hidden="true">↗</span></a>
+    <a href="#top" data-view-target="home">Back to top ↑</a>
+  </footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-frame">
+      <div class="dialog-toolbar"><span class="dialog-mark">AF / WORK</span><button class="dialog-close" type="button" data-close-project aria-label="Back to academic works"><span aria-hidden="true">←</span> Back to academic works</button></div>
+      <div id="projectContent" class="dialog-body"></div>
+    </div>
+  </dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <div class="lightbox-toolbar"><span id="lightboxCount"></span><button type="button" id="lightboxZoom" class="dialog-close" aria-pressed="false">Zoom</button><button type="button" class="dialog-close" data-close-lightbox>Close <span aria-hidden="true">×</span></button></div>
+    <button class="lightbox-step lightbox-prev" type="button" aria-label="Previous image">←</button>
+    <figure class="lightbox-figure"><img id="lightboxImage" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+    <button class="lightbox-step lightbox-next" type="button" aria-label="Next image">→</button>
+    <p class="lightbox-hint">Select the image to zoom</p>
+  </dialog>
+</body>
+</html>
